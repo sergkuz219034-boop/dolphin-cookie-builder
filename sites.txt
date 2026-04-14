@@ -1,0 +1,8 @@
+https://www.google.com,
+https://yandex.ru,
+https://www.superjob.ru,
+https://hh.ru,
+https://rabota.ru,
+https://www.avito.ru,
+https://vk.com,
+https://mail.ru
