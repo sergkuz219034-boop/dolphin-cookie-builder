@@ -15,7 +15,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 # Настройки
-COOKIES_FILE = "cookies.json"
+COOKIES_FILE = "collected_cookies.json"
 CDP_PORT = 9222
 
 
@@ -91,9 +91,9 @@ def inject_cookies():
             print("    2. Авторизоваться на superjob.ru")
             print("    3. Экспортировать свежие cookies")
         else:
-            print("[OK] Cookies загруены успешно! Вы авторизованы на SuperJob ✓")
+            print("[OK] Cookies загружены успешно! Вы авторизованы на SuperJob ✓")
 
-        print("\n[Готово] Cookies загруены в Dolphin Anty браузер")
+        print("\n[Готово] Cookies загружены в Dolphin Anty браузер")
 
 
 if __name__ == "__main__":

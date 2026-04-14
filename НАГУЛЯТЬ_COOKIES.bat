@@ -22,12 +22,19 @@ if errorlevel 1 (
     exit /b 1
 )
 
-REM Проверяем playwright
+REM Проверяем зависимости
 python -c "import playwright" >nul 2>&1
 if errorlevel 1 (
-    echo [!] Устанавливаю зависимости...
+    echo [!] Устанавливаю playwright...
     pip install playwright
     python -m playwright install chromium
+    echo.
+)
+
+python -c "import requests" >nul 2>&1
+if errorlevel 1 (
+    echo [!] Устанавливаю requests...
+    pip install requests
     echo.
 )
 
