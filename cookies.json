@@ -1,0 +1,151 @@
+{
+  "profile_name": "Dolphin Robot Cookie Builder",
+  "version": "1.0",
+  "description": "Конфигурация для нагуливания cookies на сайтах перед работой",
+  "settings": {
+    "min_time_per_site": 30,
+    "max_time_per_site": 180,
+    "scroll_pages": true,
+    "click_random_links": true,
+    "accept_cookies_popup": true,
+    "wait_between_sites": [
+      5,
+      15
+    ]
+  },
+  "sites": [
+    {
+      "url": "https://www.google.com",
+      "domain": ".google.com",
+      "actions": [
+        "search",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "CONSENT",
+        "NID",
+        "SID",
+        "HSID"
+      ]
+    },
+    {
+      "url": "https://yandex.ru",
+      "domain": ".yandex.ru",
+      "actions": [
+        "search",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "Session_id",
+        "yandexuid",
+        "yuid"
+      ]
+    },
+    {
+      "url": "https://www.superjob.ru",
+      "domain": ".superjob.ru",
+      "actions": [
+        "browse",
+        "scroll",
+        "click_jobs"
+      ],
+      "cookies_to_build": [
+        "session_id",
+        "user_id",
+        "last_visit"
+      ]
+    },
+    {
+      "url": "https://hh.ru",
+      "domain": ".hh.ru",
+      "actions": [
+        "browse",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "hh_uid",
+        "sid",
+        "access_token"
+      ]
+    },
+    {
+      "url": "https://rabota.ru",
+      "domain": ".rabota.ru",
+      "actions": [
+        "browse",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "session",
+        "user_token"
+      ]
+    },
+    {
+      "url": "https://www.avito.ru",
+      "domain": ".avito.ru",
+      "actions": [
+        "browse",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "avito_id",
+        "session_id",
+        "sid"
+      ]
+    },
+    {
+      "url": "https://vk.com",
+      "domain": ".vk.com",
+      "actions": [
+        "browse",
+        "scroll"
+      ],
+      "cookies_to_build": [
+        "remixsid",
+        "remixlang",
+        "remixua"
+      ]
+    },
+    {
+      "url": "https://mail.ru",
+      "domain": ".mail.ru",
+      "actions": [
+        "browse"
+      ],
+      "cookies_to_build": [
+        "sdc",
+        "sdcs",
+        "Mpop"
+      ]
+    }
+  ],
+  "cookie_patterns": {
+    "session_cookies": [
+      "session_id",
+      "sid",
+      "PHPSESSID",
+      "JSESSIONID"
+    ],
+    "tracking_cookies": [
+      "_ga",
+      "_gid",
+      "_ym_uid",
+      "yandexuid",
+      "fbp",
+      "gcl_au"
+    ],
+    "auth_cookies": [
+      "token",
+      "access_token",
+      "user_token",
+      "auth_key"
+    ],
+    "analytics_cookies": [
+      "CONSENT",
+      "NID",
+      "MUID",
+      "_ga",
+      "_gat"
+    ]
+  }
+}
